@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<apns version="8">
+    <apn carrier="TTD Mobile Internet"
+         mcc="232" mnc="03"
+         mvno_type="spn" mvno_match_data="TTD Mobile"
+         apn="ttd-internet.net"
+         user="TTD Mobile" password="TTD" authtype="1"
+         type="default,supl,mms"
+         mmsc="https://mms.ttd-mobile.net/"
+         protocol="IPV4V6" roaming_protocol="IPV4V6" />
+
+    <apn carrier="TTD Mobile Hotspot"
+         mcc="232" mnc="03"
+         mvno_type="spn" mvno_match_data="TTD Mobile"
+         apn="ttd-hotspot.net"
+         user="TTD Mobile" password="TTD" authtype="1"
+         type="dun"
+         protocol="IPV4V6" roaming_protocol="IPV4V6" />
+
+    <apn carrier="TTD Mobile IMS"
+         mcc="232" mnc="03"
+         mvno_type="spn" mvno_match_data="TTD Mobile"
+         apn="ims"
+         type="ims"
+         protocol="IPV4V6" roaming_protocol="IPV4V6"
+         user_visible="false" />
+</apns>

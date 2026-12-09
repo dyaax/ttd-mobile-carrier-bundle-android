@@ -1,0 +1,9 @@
+carrier_id {
+  canonical_id: 0
+  carrier_name: "TTD Mobile"
+  carrier_attribute {
+    mccmnc_tuple: "23203"
+    spn: "TTD Mobile"
+  }
+  parent_canonical_id: 0
+}
