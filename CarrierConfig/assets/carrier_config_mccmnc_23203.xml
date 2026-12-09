@@ -22,13 +22,18 @@
 
         <boolean name="carrier_wfc_ims_available_bool" value="true" />
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="false" />
-        <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="false" />
+        <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true" />
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="2" />
         <boolean name="editable_wfc_mode_bool" value="true" />
         <boolean name="editable_wfc_roaming_mode_bool" value="true" />
         <boolean name="carrier_wfc_supports_wifi_only_bool" value="true" />
         <int name="wfc_spn_format_idx_int" value="1" />
+        <string name="iwlan.epdg_static_address_string">epdg.epc.mnc003.mcc232.pub.3gppnetwork.org</string>
+        <int-array name="iwlan.epdg_address_priority_int_array" num="2">
+            <item value="1" />
+            <item value="0" />
+        </int-array>
 
         <int-array name="carrier_nr_availabilities_int_array" num="2">
             <item value="1" />
@@ -37,8 +42,9 @@
         <int-array name="additional_nr_advanced_bands_int_array" num="1">
             <item value="78" />
         </int-array>
-        <string name="5g_icon_configuration_string">connected_mmwave:5G_Plus,connected:5G,not_restricted_rrc_idle:5G,not_restricted_rrc_con:5G</string>
+        <string name="5g_icon_configuration_string">connected_mmwave:5G_Plus,connected:5G</string>
         <boolean name="hide_lte_plus_data_icon_bool" value="false" />
+        <int name="lte_plus_threshold_bandwidth_khz_int" value="0" />
         <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
         <boolean name="prefer_2g_bool" value="true" />
 
@@ -49,6 +55,7 @@
         <boolean name="additional_settings_caller_id_visibility_bool" value="true" />
         <boolean name="additional_settings_call_waiting_visibility_bool" value="true" />
 
+        <boolean name="require_entitlement_checks_bool" value="false" />
         <boolean name="carrier_settings_enable_bool" value="false" />
         <boolean name="show_ims_registration_status_bool" value="true" />
         <boolean name="hide_carrier_network_settings_bool" value="false" />

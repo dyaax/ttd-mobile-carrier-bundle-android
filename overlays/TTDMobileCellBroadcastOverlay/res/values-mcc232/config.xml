@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cmas_presidential_alerts_channels_range_strings" translatable="false">
+        <item>0x1112:rat=gsm, emergency=true, always_on=true</item>
+        <item>0x111F:rat=gsm, emergency=true, always_on=true</item>
+    </string-array>
+    <string-array name="cmas_alert_extreme_channels_range_strings" translatable="false">
+        <item>0x1113-0x1114:rat=gsm, emergency=true</item>
+        <item>0x1120-0x1121:rat=gsm, emergency=true</item>
+    </string-array>
+    <string-array name="cmas_alerts_severe_range_strings" translatable="false">
+        <item>0x1115-0x111A:rat=gsm, emergency=true</item>
+        <item>0x1122-0x1127:rat=gsm, emergency=true</item>
+    </string-array>
+    <string-array name="cmas_amber_alerts_channels_range_strings" translatable="false">
+        <item>0x111B:rat=gsm, emergency=true</item>
+        <item>0x1128:rat=gsm, emergency=true</item>
+    </string-array>
+    <string-array name="public_safety_messages_channels_range_strings" translatable="false">
+        <item>0x112C-0x112D:rat=gsm, emergency=true</item>
+    </string-array>
+    <string-array name="required_monthly_test_range_strings" translatable="false">
+        <item>0x111C:rat=gsm, emergency=true</item>
+        <item>0x1129:rat=gsm, emergency=true</item>
+    </string-array>
+    <string-array name="exercise_alert_range_strings" translatable="false">
+        <item>0x111D:rat=gsm, emergency=true</item>
+        <item>0x112A:rat=gsm, emergency=true</item>
+    </string-array>
+    <string name="cmas_presidential_level_alert">AT-Alert Notfallalarm</string>
+    <string name="cmas_extreme_alert">AT-Alert Extreme Gefahr</string>
+    <string name="cmas_severe_alert">AT-Alert Erhebliche Gefahr</string>
+    <string name="cmas_amber_alert">AT-Alert Vermisste Person</string>
+    <string name="public_safety_message">AT-Alert Gefahreninformation</string>
+    <string name="cmas_required_monthly_test">AT-Alert Test</string>
+    <string name="cmas_exercise_alert">AT-Alert Test</string>
+</resources>
