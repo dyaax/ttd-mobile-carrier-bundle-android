@@ -40,9 +40,14 @@ android/
 | **5G UC** on band n78 (3.5 GHz) | n78 is listed in `additional_nr_advanced_bands_int_array`, so it counts as "NR advanced" and shows the advanced icon. The SystemUI overlay redraws that icon as **5G UC**. | ✅ |
 | **5G+** with 2+ NR carriers (NR-CA) on other bands | Android has only **two** 5G icons (normal and advanced). It can't show a third one. NR-CA on other bands shows **5G**. | ⚠️ not possible |
 | **5G** on any other NR band | `5g_icon_configuration_string` = `connected_mmwave:5G_Plus,connected:5G` | ✅ |
-| **LTE+** with 2+ LTE carriers | `hide_lte_plus_data_icon_bool` = false, `lte_plus_threshold_bandwidth_khz_int` = 0, so any LTE carrier aggregation shows LTE+ | ✅ |
-| **LTE** | `show_4g_for_lte_data_icon_bool` = false shows "LTE", not "4G" | ✅ |
+| **LTE+** with 2+ LTE carriers | `hide_lte_plus_data_icon_bool` = false, `lte_plus_threshold_bandwidth_khz_int` = 0, so any LTE carrier aggregation shows **LTE+** (never 4G+) | ✅ |
+| **LTE** | `show_4g_for_lte_data_icon_bool` = false shows **LTE** (never 4G) | ✅ |
 | 5G icon only while 5G is actually connected | The icon config has no `not_restricted_rrc_*` entries, so a cell that only advertises 5G shows LTE | ✅ |
+
+**LTE, not 4G:** `show_4g_for_lte_data_icon_bool` = false is the switch for this. On stock Android it decides both
+icons: LTE instead of 4G, and LTE+ instead of 4G+. Some phone makers (for example Samsung or Xiaomi) draw the
+status bar with their own software and pick "4G" by country. On those phones it only changes if the maker takes
+over the setting. The `enhanced_4g_lte_*` keys are only the name of the VoLTE switch, not the icon.
 
 The overlay uses `values-mcc232-mnc03` / `drawable-mcc232-mnc03` resources. Android can't filter
 resources by SPN, so **Magenta's own SIMs would also see 5G UC** on a phone with this overlay. On dual-SIM
