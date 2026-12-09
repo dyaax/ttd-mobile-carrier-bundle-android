@@ -1,6 +1,7 @@
 # TTD Mobile – Android Carrier Config (Beta 1.0.0)
 
-The Android counterpart of the iOS carrier bundle in this repo. It is for **TTD Mobile**, an MVNO on
+The Android counterpart of the [TTD Mobile iOS carrier bundle](https://github.com/dyaax/ttd-mobile-carrier-bundle-ios).
+It is for **TTD Mobile**, an MVNO on
 **Magenta Telekom AT** (232-03), and applies to SIMs whose SPN is **"TTD Mobile"**.
 
 > **Unofficial draft.** Not made or distributed by Google, the Android Open Source Project or Magenta
@@ -11,7 +12,7 @@ The Android counterpart of the iOS carrier bundle in this repo. It is for **TTD 
 ## Files
 
 ```
-android/
+ttd-mobile-carrier-bundle-android/
 ├── README.md
 ├── CarrierConfig/assets/carrier_config_mccmnc_23203.xml    ← carrier settings (VoLTE, Wi-Fi Calling, 5G, MMS…)
 ├── apns/apns-conf_ttd.xml                                   ← APN entries
@@ -121,3 +122,8 @@ Where to check:
 - Icon: `frameworks/base/packages/SettingsLib/res/` and `SettingsLib/src/.../mobile/TelephonyIcons.java`
 - AT-Alert: `packages/apps/CellBroadcastReceiver/res/values/config.xml` and `strings.xml`
 - On a phone: `adb shell dumpsys carrier_config` shows the config that is actually applied
+
+## Changelog
+
+- **1.0.0 beta** – First Android version: carrier config, APNs, carrier ID entry, emergency numbers,
+  5G UC icon overlay and AT-Alert overlay. Moved out of the iOS repo into its own repository.
